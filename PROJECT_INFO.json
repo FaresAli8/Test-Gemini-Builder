@@ -1,0 +1,14 @@
+{
+  "appName": "SmartQR",
+  "packageName": "com.smartqr.app",
+  "minSdk": 24,
+  "targetSdk": 34,
+  "versionName": "1.0",
+  "versionCode": 1,
+  "mainFeatures": [
+    "QR Code Scanning using CameraX and ML Kit",
+    "QR Code Generation using ZXing",
+    "Material 3 UI with RTL Support",
+    "Support for URLs and Text conversion"
+  ]
+}
